@@ -1,0 +1,188 @@
+[2026-01-01 17:04:24] Donation added: Money from adf
+[2026-01-01 17:13:59] Donation added: Money from arj
+[2026-01-01 17:14:22] Donation added: Item from qwer
+[2026-01-01 17:15:15] Donation added: Money from aaaa
+[2026-01-01 17:19:28] Donation added: Money from adff
+[2026-01-01 17:23:15] Donation added: Money from addds
+[2026-01-01 17:26:35] Donation added: Money from qqq
+[2026-01-01 17:26:57] Donation added: Money from www
+[2026-01-01 17:31:30] Donation added: Money from afaf
+[2026-01-01 17:31:48] Donation added: Item from qwqw
+[2026-01-01 17:36:01] Donation added: Money from adfdf
+[2026-01-01 17:37:34] Donation added: Money from agag
+[2026-01-01 17:38:10] Donation added: Money from qwerrw
+[2026-01-01 17:38:32] Donation added: Item from tqyg
+[2026-01-01 17:45:31] Inventory updated: wewe (+12 kg)
+[2026-01-01 17:45:56] Inventory updated: wewe (+10 kg)
+[2026-01-01 17:46:13] Inventory updated: wewe (+10 kg)
+[2026-01-01 17:46:35] Inventory updated: wewe (+1 kg)
+[2026-01-01 17:46:45] Inventory updated: wewe (+0 kg)
+[2026-01-01 17:46:56] Inventory updated: wewe (+10 kg)
+[2026-01-01 17:49:07] Inventory updated: qqq (+12 kg)
+[2026-01-01 18:05:52] Inventory updated: Rice (+10 kg)
+[2026-01-01 18:38:24] Inventory auto-added from donation: a (12.0 kg)
+[2026-01-01 18:38:24] Donation added: Item from a
+[2026-01-01 18:39:05] Inventory auto-added from donation: bbb (123.0 g)
+[2026-01-01 18:39:05] Donation added: Item from bb
+[2026-01-01 19:00:01] Inventory auto-added from donation: rere (23.0 kg)
+[2026-01-01 19:00:01] Donation added: Item from qqq
+[2026-01-01 19:03:29] Donation added: Money from a
+[2026-01-01 19:03:52] Inventory auto-added from donation: aa (12.0 kg)
+[2026-01-01 19:03:52] Donation added: Item from aa
+[2026-01-01 19:04:26] Inventory auto-added from donation: aaa (12.0 litre)
+[2026-01-01 19:04:26] Donation added: Item from aaa
+[2026-01-01 19:12:36] Inventory auto-added from donation: aaa (12.0 kg)
+[2026-01-01 19:12:36] Donation added: Item from aaa
+[2026-01-01 19:14:19] Inventory auto-updated from donation: aaa (+12.0 kg)
+[2026-01-01 19:14:19] Donation added: Item from aaa
+[2026-01-01 19:14:32] Inventory auto-updated from donation: aaa (+12.0 kg)
+[2026-01-01 19:14:32] Donation added: Item from aaa
+[2026-01-01 19:15:38] Inventory auto-added from donation: aaa (12.0 g)
+[2026-01-01 19:15:38] Donation added: Item from aa
+[2026-01-01 19:18:58] Inventory auto-added from donation: qw (12.0 kg)
+[2026-01-01 19:18:58] Donation added: Item from qw
+[2026-01-01 19:23:41] Donation added: Money from arar
+[2026-01-01 19:23:56] Inventory auto-added from donation: ytr (43.0 kg)
+[2026-01-01 19:23:56] Donation added: Item from qwe
+[2026-01-01 20:00:01] Inventory updated: aaa (+3.0)
+[2026-01-01 20:00:25] Inventory updated: aaaaaaa (+20.0 kg)
+[2026-01-01 20:04:49] Inventory updated: afdf (+12.0 packets)
+[2026-01-01 20:05:30] Inventory updated: qw (+2.0)
+[2026-01-01 20:05:31] Inventory updated: qw (+0.0)
+[2026-01-01 20:05:41] Inventory updated: afdf (+3.0)
+[2026-01-01 20:05:43] Inventory updated: afdf (+0.0)
+[2026-01-01 20:05:55] Inventory updated: afdferer (+20.0 ml)
+[2026-01-01 20:07:24] Inventory updated: aaa (+105.0)
+[2026-01-01 20:07:35] Inventory updated: aaag (+120.0 g)
+[2026-01-01 20:07:57] Inventory updated: aaa (+0.0)
+[2026-01-01 20:07:57] Inventory updated: aaa (+0.0)
+[2026-01-01 20:07:57] Inventory updated: aaa (+0.0)
+[2026-01-01 20:08:02] Inventory updated: aaa (+30.0)
+[2026-01-01 20:08:11] Inventory updated: aaayt (+150.0 ml)
+[2026-01-01 20:09:45] Inventory updated: aefv (+34.0 litre)
+[2026-01-01 20:13:43] Inventory updated: qwdg (+12.0 g)
+[2026-01-01 21:15:21] Inventory updated: Rice (+40.0 kg)
+[2026-01-01 21:30:38] Inventory auto-updated from donation: Rice (+25.0 kg)
+[2026-01-01 21:30:38] Donation added: Item from Test Donor
+[2026-01-01 21:34:04] Inventory auto-updated from donation: Rice (+25.0 kg)
+[2026-01-01 21:34:04] Inventory auto-updated from donation: Rice (+25.0 kg)
+[2026-01-01 21:34:04] Donation added: Item from Test Donor
+[2026-01-01 21:35:20] Inventory auto-updated from donation: Rice (+25.0 kg)
+[2026-01-01 21:35:20] Donation added: Item from Test Donor
+[2026-01-01 21:36:31] Inventory auto-updated from donation: Rice (+25.0 kg)
+[2026-01-01 21:36:31] Donation added: Item from Test Donor
+[2026-01-01 21:43:01] Inventory auto-updated from donation: ee (+12.0 kg)
+[2026-01-01 21:43:01] Donation added: Item from qq
+[2026-01-01 21:47:05] Inventory auto-updated from donation: re (+12.0 kg)
+[2026-01-01 21:47:05] Donation added: Item from qw
+[2026-01-01 21:48:16] Inventory auto-updated from donation: Rice (+25.0 kg)
+[2026-01-01 21:48:16] Donation added: Item from td
+[2026-01-01 21:49:41] Inventory auto-updated from donation: Rice  (+10.0 kg)
+[2026-01-01 21:49:41] Donation added: Item from tdd
+[2026-01-01 21:50:10] Inventory auto-updated from donation: Rice (+10.0 kg)
+[2026-01-01 21:50:10] Donation added: Item from Rt
+[2026-01-01 21:55:21] Inventory auto-updated from donation: Rice (+25.0 kg)
+[2026-01-01 21:55:21] Donation added: Item from ts
+[2026-01-01 22:00:28] Inventory updated from donation: Rice (+25.0 kg)
+[2026-01-01 22:00:28] Donation added: Item from td
+[2026-01-01 22:00:59] Inventory updated from donation: Rice (+10.0 kg)
+[2026-01-01 22:00:59] Donation added: Item from df
+[2026-01-01 22:02:12] Inventory updated: ball (+20.0 kg)
+[2026-01-01 22:03:26] Inventory updated: Rice (+50.0 kg)
+[2026-01-01 22:06:40] Inventory updated: Rice (-25.0)
+[2026-01-01 22:06:41] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:41] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:41] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:42] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:42] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:43] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:44] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:48] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:48] Inventory updated: Rice (+0.0)
+[2026-01-01 22:06:48] Inventory updated: Rice (+0.0)
+[2026-01-01 22:21:45] Inventory updated: Rie (+25.0 kg)
+[2026-01-01 22:22:17] Inventory updated: Rice (+25.0 kg)
+[2026-01-01 22:39:22] Inventory updated: Rice (-10)
+[2026-01-01 22:39:22] Distribution made: 10 Rice to aa
+[2026-01-01 22:39:34] Shelter added: aaa
+[2026-01-02 09:38:04] Inventory updated: Rice (-5.0)
+[2026-01-02 09:38:26] Inventory updated: Rice (+0.0)
+[2026-01-02 09:38:28] Inventory updated: Rice (+0.0)
+[2026-01-02 09:38:32] Inventory updated: Rice (+0.0)
+[2026-01-02 09:38:36] Inventory updated: Rice (+0.0)
+[2026-01-02 09:38:58] Inventory updated: Rice (+0.0)
+[2026-01-02 09:39:06] Inventory updated: Rice (+0.0)
+[2026-01-02 09:39:11] Inventory updated: Rice (+15.0)
+[2026-01-02 09:39:23] Inventory updated: Rice (+25.0)
+[2026-01-02 09:39:51] Inventory updated: Bread (+25.0 pcs)
+[2026-01-02 09:40:03] Donation added: Money from qw
+[2026-01-02 09:40:30] Inventory updated from donation: Water (+12.0 litre)
+[2026-01-02 09:40:30] Donation added: Item from qq
+[2026-01-02 09:41:05] Inventory updated: Rice (-5)
+[2026-01-02 09:41:05] Distribution made: 5 Rice to a
+[2026-01-02 10:13:39] Inventory updated: Rie (+25.0 kg)
+[2026-01-02 10:13:54] Inventory updated from donation: Rice (+10.0 kg)
+[2026-01-02 10:13:54] Donation added: Item from re
+[2026-01-02 10:29:47] Inventory updated from donation: Qq (+12.0 kg)
+[2026-01-02 10:29:47] Donation added: Item from we
+[2026-01-02 10:47:16] Shelter added: a
+[2026-01-02 10:47:47] Shelter added: b
+[2026-01-02 10:48:50] Inventory updated: Rice (+15.0)
+[2026-01-02 10:49:01] Inventory updated: Rice (+25.0)
+[2026-01-02 10:49:15] Inventory updated: Rice (-25.0)
+[2026-01-02 10:50:39] Inventory updated: Rice (+0.0)
+[2026-01-02 10:51:12] Inventory updated: Rice (-15.0)
+[2026-01-02 10:51:41] Inventory updated: Rice (-10.0)
+[2026-01-02 10:52:54] Inventory updated from donation: Rice (+20.0 kg)
+[2026-01-02 10:52:54] Donation added: Item from tr
+[2026-01-02 10:54:01] Inventory updated from donation: Dal (+10.0 kg)
+[2026-01-02 10:54:01] Donation added: Item from qwq
+[2026-01-02 10:55:35] Shelter updated: a occupancy to 0
+[2026-01-02 10:55:43] Shelter updated: a occupancy to 1
+[2026-01-02 10:55:46] Shelter updated: a occupancy to 0
+[2026-01-02 11:08:52] Shelter updated: a occupancy to 20
+[2026-01-02 11:11:04] Shelter updated: a capacity to 40
+[2026-01-02 11:11:08] Shelter updated: a occupancy to 30
+[2026-01-02 11:11:13] Shelter updated: a occupancy to 20
+[2026-01-02 11:11:22] Shelter updated: b occupancy to 10
+[2026-01-02 11:11:27] Shelter updated: b occupancy to 0
+[2026-01-02 11:12:54] Donation added: Money from qt
+[2026-01-02 11:15:38] Inventory updated: Rie (+25.0)
+[2026-01-02 11:15:48] Inventory updated: Rie (-50)
+[2026-01-02 11:15:48] Distribution made: 50 Rie to a
+[2026-01-02 11:18:51] Inventory item removed: Rie
+[2026-01-02 11:19:28] Inventory updated: Qs (+5.0 kg)
+[2026-01-02 11:19:40] Inventory item removed: Qs
+[2026-01-02 11:34:26] Inventory item removed: Qq
+[2026-01-02 11:35:23] Shelter added: c
+[2026-01-02 11:49:20] Volunteer added: a
+[2026-01-02 11:52:23] Volunteer added: aer
+[2026-01-02 12:04:32] Inventory updated: Rice (+10.0)
+[2026-01-02 12:05:17] Inventory updated: Water (+100.0 litre)
+[2026-01-02 12:05:47] Inventory updated: Medicine (+10.0 pcs)
+[2026-01-02 12:07:15] Inventory updated: Rice (+10.0)
+[2026-01-02 12:48:02] Inventory item removed: Medicine
+[2026-01-02 12:49:39] Volunteer added: ds
+[2026-01-02 12:55:10] Inventory updated: Rice (+40.0)
+[2026-01-02 12:55:18] Inventory updated: Rice (+120.0)
+[2026-01-02 12:56:23] Shelter added: d
+[2026-01-02 12:57:21] Inventory updated: Rice (-10)
+[2026-01-02 12:57:21] Distribution made: 10 Rice to a
+[2026-01-02 13:13:46] Volunteer added: ewqr
+[2026-01-02 13:13:55] Donation added: Money from rew
+[2026-01-02 13:14:17] Shelter added: e
+[2026-01-02 13:14:29] Shelter updated: e capacity to 100
+[2026-01-02 13:15:08] Shelter updated: e capacity to 1
+[2026-01-02 13:15:35] Shelter updated: c capacity to 10
+[2026-01-02 13:16:11] Shelter updated: a capacity to 40
+[2026-01-02 13:16:17] Shelter updated: a occupancy to 40
+[2026-01-02 13:16:35] Shelter updated: b occupancy to 20
+[2026-01-02 13:16:39] Shelter updated: c occupancy to 10
+[2026-01-02 13:16:48] Shelter updated: d occupancy to 20
+[2026-01-02 13:16:51] Shelter updated: e occupancy to 1
+[2026-01-02 13:25:23] Inventory updated: Rice (-180.0)
+[2026-01-02 13:28:31] Donation added: Money from nev
+[2026-01-02 16:04:03] User logged in: admin
+[2026-01-05 16:00:33] User logged in: admin
+[2026-01-05 16:58:06] Failed login attempt for user: trg5rgr
+[2026-01-05 16:58:14] User logged in: admin
